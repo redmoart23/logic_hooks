@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1757,
+        "account_id": 242,
+        "availability_status": "online",
+        "auto_offline": true,
+        "confirmed": true,
+        "email": "isabelcampillo28@hotmail.com",
+        "available_name": "Isabel Cristina Campillo Molina",
+        "name": "Isabel Cristina Campillo Molina",
+        "role": "agent",
+        "thumbnail": "",
+        "custom_role_id": null
+    },
+    {
+        "id": 1773,
+        "account_id": 242,
+        "availability_status": "offline",
+        "auto_offline": false,
+        "confirmed": true,
+        "email": "gestionpacientesniquia@santalucia.com.co",
+        "available_name": "ALEJANDRA JIMENEZ",
+        "name": "Alejandra Jimenez",
+        "role": "agent",
+        "thumbnail": "",
+        "custom_role_id": null
+    },
+    {
+        "id": 1770,
+        "account_id": 242,
+        "availability_status": "offline",
+        "auto_offline": false,
+        "confirmed": true,
+        "email": "gestionpacientes@santalucia.com.co",
+        "available_name": "Lina Muñoz",
+        "name": "Lina Muñoz",
+        "role": "agent",
+        "thumbnail": "",
+        "custom_role_id": null
+    },
+    {
+        "id": 5119,
+        "account_id": 242,
+        "availability_status": "offline",
+        "auto_offline": true,
+        "confirmed": true,
+        "email": "sindycorrea@hotmail.com",
+        "available_name": "SINDY YURANY CORREA GIRALDO",
+        "name": "SINDY YURANY CORREA GIRALDO",
+        "role": "agent",
+        "thumbnail": "",
+        "custom_role_id": null
+    },
+    {
+        "id": 3932,
+        "account_id": 242,
+        "availability_status": "offline",
+        "auto_offline": true,
+        "confirmed": true,
+        "email": "saragl1319@outlook.com",
+        "available_name": "Johana Riaño ",
+        "name": "Johana Riaño ",
+        "role": "agent",
+        "thumbnail": "",
+        "custom_role_id": null
+    },
+    {
+        "id": 1756,
+        "account_id": 242,
+        "availability_status": "online",
+        "auto_offline": true,
+        "confirmed": true,
+        "email": "julietha524@hotmail.com",
+        "available_name": "Linid Julieth Álvarez Mejía",
+        "name": "Linid Julieth Álvarez Mejía",
+        "role": "agent",
+        "thumbnail": "",
+        "custom_role_id": null
+    },
+    {
+        "id": 1772,
+        "account_id": 242,
+        "availability_status": "offline",
+        "auto_offline": false,
+        "confirmed": true,
+        "email": "atencionpacientes3@santalucia.com.co",
+        "available_name": "Yenny Marcela Espinosa",
+        "name": "Yenny Marcela Espinosa",
+        "role": "agent",
+        "thumbnail": "",
+        "custom_role_id": null
+    }
+]

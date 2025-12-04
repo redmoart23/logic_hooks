@@ -1,0 +1,146 @@
+{
+  "locale": "es",
+  "title": "Actualización de Datos",
+  "description": "Óptica Santa Lucía",
+  "logo": "data:image/avif;base64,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",
+  "completedHtmlOnCondition": [
+    {
+      "expression": "({nps-score} <= 6)",
+      "html": {
+        "default": "Thanks for your feedback! We highly value all ideas and suggestions from our customers, whether they're positive or critical. In the future, our team might reach out to you to learn more about how we can further improve our product so that it exceeds your expectations.",
+        "es": "¡Gracias por tus comentarios! Valoramos enormemente todas las ideas y sugerencias de nuestros clientes, sean positivas o críticas. En el futuro, es posible que nuestro equipo se ponga en contacto contigo para conocer más detalles sobre cómo podemos mejorar aún más nuestro producto y superar tus expectativas."
+      }
+    },
+    {
+      "expression": "{nps-score} = 6 or {nps-score} = 7",
+      "html": {
+        "default": "Thanks for your feedback. Our goal is to create the best possible product, and your thoughts, ideas, and suggestions play a major role in helping us identify opportunities to improve.",
+        "es": "Gracias por tus comentarios. Nuestro objetivo es crear la mejor experiencia posible, y tus opiniones, ideas y sugerencias desempeñan un papel fundamental para ayudarnos a identificar oportunidades de mejora."
+      }
+    },
+    {
+      "expression": "{nps-score} >= 8",
+      "html": {
+        "default": "Thanks for your feedback. It's great to hear that you're a fan of our product. Your feedback helps us discover new opportunities to improve it and make sure you have the best possible experience.",
+        "es": "Gracias por sus comentarios. Es genial saber que eres fanático de nuestro producto. Sus comentarios nos ayudan a descubrir nuevas oportunidades para mejorarlo y asegurarnos de que tenga la mejor experiencia posible."
+      }
+    }
+  ],
+  "pages": [
+    {
+      "name": "page1",
+      "elements": [
+        {
+          "type": "text",
+          "name": "question1",
+          "title": "Tu Nombre",
+          "isRequired": true
+        },
+        {
+          "type": "text",
+          "name": "question2",
+          "title": "Tus Apellidos",
+          "isRequired": true
+        },
+        {
+          "type": "dropdown",
+          "name": "question3",
+          "title": "Tipo Documento",
+          "isRequired": true,
+          "choices": [
+            {
+              "value": "Item 1",
+              "text": "CC"
+            },
+            {
+              "value": "Item 2",
+              "text": "TI"
+            },
+            {
+              "value": "Item 3",
+              "text": "CE"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "name": "question4",
+          "title": "Número de Documento",
+          "isRequired": true
+        },
+        {
+          "type": "boolean",
+          "name": "acepta_recibir_informacion",
+          "title": {
+            "es": "Acepto recibir información promocional"
+          },
+          "description": {
+            "es": "Al llenar este formulario, acepta nuestra política de tratamiento de datos, la cual puede consultar en el siguiente enlace: https://onx.la/1c95e"
+          }
+        },
+        {
+          "type": "text",
+          "name": "telefono_celular",
+          "visibleIf": "{acepta_recibir_informacion} = true",
+          "title": {
+            "es": "Tu teléfono celular"
+          },
+          "inputType": "tel"
+        },
+        {
+          "type": "text",
+          "name": "email",
+          "visibleIf": "{acepta_recibir_informacion} = true",
+          "title": {
+            "es": "Tu correo electrónico"
+          },
+          "requiredIf": "{acepta_recibir_informacion} = true",
+          "inputType": "email"
+        },
+        {
+          "type": "rating",
+          "name": "question5",
+          "title": "¿Qué tan satisfecho se encuentra con la atención recibida en nuestra sede?",
+          "isRequired": true,
+          "rateType": "smileys"
+        },
+        {
+          "type": "rating",
+          "name": "nps-score",
+          "title": "En una escala de 0 a 10, ¿Qué tan probable es que nos recomiende con un colega o amigo?\n\n",
+          "isRequired": true,
+          "rateCount": 11,
+          "rateMin": 0,
+          "rateMax": 10,
+          "minRateDescription": "Poco Probable",
+          "maxRateDescription": "Muy Probable",
+          "rateDescriptionLocation": "bottom"
+        },
+        {
+          "type": "comment",
+          "name": "disappointing-experience",
+          "visibleIf": "{nps-score} <= 5",
+          "title": "¿Cómo te desepcionamos y que podríamos haber hecho mejor?",
+          "maxLength": 300
+        },
+        {
+          "type": "comment",
+          "name": "improvements-required",
+          "visibleIf": "{nps-score} >= 6",
+          "title": "¿Qué podríamos hacer para que tu experiencia fuera más satisfactoria?",
+          "maxLength": 300
+        }
+      ]
+    }
+  ],
+  "calculatedValues": [
+    {
+      "name": "tapid",
+      "includeIntoResult": true
+    }
+  ],
+  "partialSendEnabled": true,
+  "showPrevButton": false,
+  "widthMode": "static",
+  "width": "1000px"
+}

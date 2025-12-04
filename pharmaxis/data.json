@@ -1,0 +1,54 @@
+[
+    {
+        "id": 1984,
+        "account_id": 209,
+        "availability_status": "online",
+        "auto_offline": true,
+        "confirmed": true,
+        "email": "gestorventas2@macier.com",
+        "available_name": "Grismely Ureña",
+        "name": "Grismely Ureña",
+        "role": "agent",
+        "thumbnail": "",
+        "custom_role_id": null
+    },
+    {
+        "id": 4723,
+        "account_id": 209,
+        "availability_status": "offline",
+        "auto_offline": true,
+        "confirmed": true,
+        "email": "eduardo.monsalve@tenebit.com.co",
+        "available_name": "Eduardo Monsalve",
+        "name": "Eduardo Monsalve - Tenebit",
+        "role": "administrator",
+        "thumbnail": "",
+        "custom_role_id": null
+    },
+    {
+        "id": 1687,
+        "account_id": 209,
+        "availability_status": "offline",
+        "auto_offline": true,
+        "confirmed": true,
+        "email": "encargadocentrocontacto@macier.com",
+        "available_name": "Penelope Medina",
+        "name": "Penelope Medina",
+        "role": "administrator",
+        "thumbnail": "",
+        "custom_role_id": null
+    },
+    {
+        "id": 4855,
+        "account_id": 209,
+        "availability_status": "offline",
+        "auto_offline": true,
+        "confirmed": true,
+        "email": "recepcion@macier.com",
+        "available_name": "Madelin Mercedes",
+        "name": "Madelin Mercedes",
+        "role": "agent",
+        "thumbnail": "",
+        "custom_role_id": null
+    }
+]

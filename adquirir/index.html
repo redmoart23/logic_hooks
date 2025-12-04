@@ -1,0 +1,34 @@
+<form action="index.php" method="post" name="DetailView" id="formDetailView">
+    <input type="hidden" name="module" value="AOS_Contracts">
+    <input type="hidden" name="record" value="70c76cb4-2670-d152-9618-5a99604689c7">
+    <input type="hidden" name="return_action">
+    <input type="hidden" name="return_module">
+    <input type="hidden" name="return_id">
+    <input type="hidden" name="module_tab">
+    <input type="hidden" name="isDuplicate" value="false">
+    <input type="hidden" name="offset" value="1">
+    <input type="hidden" name="action" value="EditView">
+    <input type="hidden" name="sugar_body_only">
+    <div class="buttons">
+        <input title="Editar" accesskey="E" class="button primary"
+            onclick="var _form = document.getElementById('formDetailView'); _form.return_module.value='AOS_Contracts'; _form.return_action.value='DetailView'; _form.return_id.value='70c76cb4-2670-d152-9618-5a99604689c7'; _form.action.value='EditView';SUGAR.ajaxUI.submitForm(_form);"
+            type="button" name="Edit" id="edit_button" value="Editar">
+        <input title="Duplicar" accesskey="U" class="button"
+            onclick="var _form = document.getElementById('formDetailView'); _form.return_module.value='AOS_Contracts'; _form.return_action.value='DetailView'; _form.isDuplicate.value=true; _form.action.value='EditView'; _form.return_id.value='70c76cb4-2670-d152-9618-5a99604689c7';SUGAR.ajaxUI.submitForm(_form);"
+            type="button" name="Duplicate" value="Duplicar" id="duplicate_button">
+        <input title="Eliminar" accesskey="D" class="button"
+            onclick="var _form = document.getElementById('formDetailView'); _form.return_module.value='AOS_Contracts'; _form.return_action.value='ListView'; _form.action.value='Delete'; if(confirm('¿Está seguro de que desea eliminar esta registro?')) SUGAR.ajaxUI.submitForm(_form); return false;"
+            type="submit" name="Delete" value="Eliminar" id="delete_button">
+        <input title="Buscar Duplicados" class="button"
+            onclick="var _form = document.getElementById('formDetailView'); _form.return_module.value='AOS_Contracts'; _form.return_action.value='DetailView'; _form.return_id.value='70c76cb4-2670-d152-9618-5a99604689c7'; _form.action.value='Step1'; _form.module.value='MergeRecords';SUGAR.ajaxUI.submitForm(_form);"
+            type="button" name="Merge" value="Buscar Duplicados" id="merge_duplicate_button">
+        <input type="button" class="button" onclick="showPopup('pdf');" value="Imprimir como PDF">
+        <input type="button" class="button" onclick="showPopup('emailpdf');" value="Enviar PDF por Email">
+        <input type="button" class="button"
+            onclick="location.replace('index.php?module=AOS_Contracts&amp;action=sincronizarOportunidades&amp;record=70c76cb4-2670-d152-9618-5a99604689c7');"
+            value="Sincronizar contrato">
+        <input id="btn_view_change_log" title="Ver Registro de Cambios" class="button"
+            onclick="open_popup(&quot;Audit&quot;, &quot;600&quot;, &quot;400&quot;, &quot;&amp;record=70c76cb4-2670-d152-9618-5a99604689c7&amp;module_name=AOS_Contracts&quot;, true, false,  { &quot;call_back_function&quot;:&quot;set_return&quot;,&quot;form_name&quot;:&quot;EditView&quot;,&quot;field_to_name_array&quot;:[] } ); return false;"
+            type="button" value="Ver Registro de Cambios">
+    </div>
+</form>
